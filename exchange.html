@@ -1,10 +1,101 @@
-<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>兑换汇率</title></head>
-<body style="font-family:sans-serif;background:#0b1f2a;color:#fff;text-align:center;padding:40px 20px;line-height:1.8">
-<h1>兑换汇率</h1><p style="color:#ffd700;font-size:22px">1元起兑</p><p>所属千岸同行</p>
-
-<h3>人民币 → 缅币</h3><p>微信 / 支付宝</p>
-<h3>缅币 → 人民币</h3><p>KBZPay / WavePay / UAB Pay / AYA Pay</p>
-<p>单笔1-200元 · 锁价30分钟 · 人工确认收款放行</p>
-<p><a href="https://wa.me/959797905861" style="background:#25D366;color:#fff;padding:16px 32px;border-radius:30px;text-decoration:none;font-weight:bold">WhatsApp下单</a></p>
-<p>contact@qianantongxing.top</p>
-</body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兑换汇率｜千岸同行</title>
+<meta name="description" content="千岸同行兑换汇率：人民币与缅币互换，1元起兑，单笔1–200元，锁价30分钟，人工确认收款后放行。">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#14313f;background:#f4f8f7;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px 48px}
+header{background:#073b4c;color:#fff;padding:36px 0 30px;margin-bottom:26px}
+header .wrap{padding-bottom:0}h1{margin:0;font-size:34px}.gold{color:#ffd166;font-size:24px;font-weight:900;margin:8px 0 0}
+header p{color:#d8ece7;margin:6px 0 0}header a{color:#fff}
+.card{background:#fff;border:1px solid #dce8e4;border-radius:18px;padding:24px;margin-bottom:16px;box-shadow:0 6px 22px rgba(7,59,76,.05)}
+label{display:block;font-weight:700;margin:16px 0 6px}label:first-child{margin-top:0}
+select,input{width:100%;padding:13px 14px;border:1px solid #b9d2ca;border-radius:12px;font-size:17px;background:#fff;color:#14313f}
+.dir{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dir button{padding:14px;border-radius:12px;border:2px solid #b9d2ca;background:#fff;font-size:16px;font-weight:800;cursor:pointer;color:#14313f}
+.dir button.on{border-color:#0b6e6e;background:#e6f4f0}
+.summary{background:#eef7f4;border-radius:14px;padding:16px 18px;margin-top:18px;white-space:pre-line}
+.err{color:#b42318;font-weight:700;margin-top:10px;min-height:1.4em}
+.btn{display:block;text-align:center;padding:15px 24px;border-radius:999px;text-decoration:none;font-weight:800;font-size:17px;margin-top:16px}
+.btn-wa{background:#25d366;color:#06351a}.btn-mail{background:#ffd166;color:#4a3200}
+ul{margin:8px 0;padding-left:22px}li{margin:6px 0}
+.note{background:#fff8e6;border:1px solid #f0d48a;border-radius:14px;padding:14px 18px}
+footer{color:#52707c;font-size:14px;text-align:center;padding:10px 20px 36px}footer a{color:#0b6e6e}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p><a href="./">← 千岸同行首页</a></p>
+<h1>兑换汇率</h1>
+<p class="gold">1元起兑</p>
+<p>所属千岸同行 · 人民币 ⇄ 缅币</p>
+</div></header>
+<div class="wrap">
+<div class="card">
+<label>兑换方向</label>
+<div class="dir">
+<button type="button" id="dirA" class="on">人民币 → 缅币</button>
+<button type="button" id="dirB">缅币 → 人民币</button>
+</div>
+<label for="amount">金额（人民币，单笔 1–200 元）</label>
+<input id="amount" type="number" inputmode="decimal" min="1" max="200" step="0.01" placeholder="例如 100">
+<label for="pay">您付款的渠道</label>
+<select id="pay"></select>
+<label for="receive">您收款的渠道</label>
+<select id="receive"></select>
+<div class="summary" id="summary"></div>
+<div class="err" id="err"></div>
+<a class="btn btn-wa" id="orderBtn" href="https://wa.me/959797905861" target="_blank" rel="noopener">WhatsApp 下单</a>
+<a class="btn btn-mail" href="mailto:contact@qianantongxing.top">发邮件咨询</a>
+</div>
+<div class="card">
+<h2 style="margin-top:0">怎么换</h2>
+<ul>
+<li>选方向、填金额、选渠道，点 WhatsApp 下单，把信息发给千岸同行。</li>
+<li>汇率下单时确认：我们回复当日汇率和应付、应收金额，确认后锁价 30 分钟。</li>
+<li>确认订单后，我们再提供对应渠道的收款码，请认准千岸同行发给您的码，不要扫来路不明的码。</li>
+<li>您付款后把付款截图发给我们，人工确认收款后放行，不自动放行。</li>
+<li>单笔限额 1–200 元人民币，超过限额请分笔或先咨询。</li>
+</ul>
+<div class="note">汇率每天都会变，本页不写死汇率，避免误导。下单时确认的汇率才是成交汇率，锁价 30 分钟内付款有效。</div>
+</div>
+<div class="card">
+<h2 style="margin-top:0">支持渠道</h2>
+<ul>
+<li>人民币：微信、支付宝</li>
+<li>缅币：KBZPay、WavePay、UAB Pay、AYA Pay</li>
+</ul>
+<p>邮箱：<a href="mailto:contact@qianantongxing.top">contact@qianantongxing.top</a></p>
+</div>
+</div>
+<footer>千岸同行 · 跨越千岸，与你同行<br>本页内容由 AI 辅助生成（AI生成），汇率与放行以人工确认结果为准。</footer>
+<script>
+var CNY=["微信","支付宝"],MMK=["KBZPay","WavePay","UAB Pay","AYA Pay"];
+var dir="A";
+var pay=document.getElementById("pay"),receive=document.getElementById("receive"),
+amount=document.getElementById("amount"),summary=document.getElementById("summary"),
+err=document.getElementById("err"),btn=document.getElementById("orderBtn");
+function fill(sel,list){sel.innerHTML="";list.forEach(function(x){var o=document.createElement("option");o.value=x;o.textContent=x;sel.appendChild(o);});}
+function setDir(d){dir=d;
+document.getElementById("dirA").className=d==="A"?"on":"";
+document.getElementById("dirB").className=d==="B"?"on":"";
+fill(pay,d==="A"?CNY:MMK);fill(receive,d==="A"?MMK:CNY);update();}
+function update(){
+var v=parseFloat(amount.value),valid=!isNaN(v)&&v>=1&&v<=200;
+var dirText=dir==="A"?"人民币 → 缅币":"缅币 → 人民币";
+var amtText=isNaN(v)?"（待填写）":v.toFixed(2)+" 元人民币";
+summary.textContent="方向："+dirText+"\n金额："+amtText+"\n付款渠道："+pay.value+"\n收款渠道："+receive.value+"\n汇率：下单时确认，确认后锁价30分钟";
+err.textContent=(!isNaN(v)&&!valid)?"金额须在 1–200 元人民币之间。":"";
+var msg="千岸同行换汇下单\n方向："+dirText+"\n金额："+amtText+"\n付款渠道："+pay.value+"\n收款渠道："+receive.value+"\n请确认汇率和收款码。";
+btn.href="https://wa.me/959797905861?text="+encodeURIComponent(msg);
+}
+document.getElementById("dirA").onclick=function(){setDir("A");};
+document.getElementById("dirB").onclick=function(){setDir("B");};
+amount.oninput=update;pay.onchange=update;receive.onchange=update;
+setDir("A");
+</script>
+</body>
+</html>
